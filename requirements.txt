@@ -1,0 +1,5 @@
+pubchempy
+matplotlib
+streamlit
+pandas
+plotly
